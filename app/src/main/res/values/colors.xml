@@ -1,0 +1,16 @@
+<resources>
+    <color name="background">#101418</color>
+    <color name="surface">#1B2228</color>
+    <color name="text_primary">#ECEFF1</color>
+    <color name="text_secondary">#90A4AE</color>
+    <color name="pill_text">#0B0E11</color>
+    <color name="needle">#FF5252</color>
+    <color name="figure8_path">#37474F</color>
+    <color name="accent">#4FC3F7</color>
+
+    <color name="accuracy_unknown">#9E9E9E</color>
+    <color name="accuracy_unreliable">#F44336</color>
+    <color name="accuracy_low">#FF9800</color>
+    <color name="accuracy_medium">#FDD835</color>
+    <color name="accuracy_high">#4CAF50</color>
+</resources>

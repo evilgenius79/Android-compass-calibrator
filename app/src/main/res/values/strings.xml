@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Compass Calibrator</string>
+
+    <string name="compass_accuracy_label">Compass accuracy</string>
+    <string name="accuracy_high">HIGH</string>
+    <string name="accuracy_medium">MEDIUM</string>
+    <string name="accuracy_low">LOW</string>
+    <string name="accuracy_unreliable">UNRELIABLE</string>
+    <string name="accuracy_unknown">UNKNOWN</string>
+    <string name="live_accuracy_label">Live accuracy</string>
+    <string name="heading_placeholder">--</string>
+    <string name="heading_format">%1$d°</string>
+    <string name="field_ok">Magnetic field: %1$d µT ✓</string>
+    <string name="field_warning">Magnetic field: %1$d µT — interference! Move away from metal and electronics</string>
+    <string name="tilt_warning">Hold the phone flat for an accurate heading</string>
+    <string name="calibrate_button">Calibrate compass</string>
+    <string name="no_magnetometer">No compass sensor on this device</string>
+
+    <string name="calibrating_title">Calibrating…</string>
+    <string name="calibrate_instructions">Hold your phone and wave it in a figure-8 motion, rotating your wrist as you go. Also try rolling the phone around all three axes. Stay away from metal objects, magnets, and electronics.</string>
+    <string name="hint_keep_going">Keep going — sweep through the figure-8 and rotate the phone on every axis.</string>
+    <string name="hint_medium">Almost there — a few more figure-8 sweeps.</string>
+    <string name="hint_high">Accuracy is HIGH — hold steady, finishing up…</string>
+    <string name="finish_button">Finish now</string>
+
+    <string name="result_title">Calibration complete</string>
+    <string name="before_label">Before</string>
+    <string name="after_label">After</string>
+    <string name="arrow">→</string>
+    <string name="result_improved">Your compass accuracy improved. Headings should now be reliable — go aim that antenna!</string>
+    <string name="result_already_high">Your compass was already at high accuracy and it still is. You’re good to go.</string>
+    <string name="result_partial">Accuracy improved but isn’t at HIGH yet. Try another round of figure-8s outdoors, away from metal and electronics.</string>
+    <string name="result_no_change">Accuracy didn’t reach HIGH. Move away from metal structures, cars, speakers, and chargers, then try again — outdoors works best.</string>
+    <string name="done_button">Back to compass</string>
+</resources>
